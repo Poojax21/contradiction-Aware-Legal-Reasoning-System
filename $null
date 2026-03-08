@@ -1,0 +1,16 @@
+Invoke-RestMethod : The operation has timed out.
+At line:1 char:1
++ Invoke-RestMethod -Uri 'http://localhost:5173/' -Method Get -TimeoutS ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-RestMethod], WebExc 
+   eption
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
+ 
+Frontend : The term 'Frontend' is not recognized as the name of a cmdlet, function, script file, or operable program. 
+Check the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:113
++ ...  -TimeoutSec 2 ; if ($?) { Frontend running } else { Frontend not run ...
++                                                          ~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Frontend:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
